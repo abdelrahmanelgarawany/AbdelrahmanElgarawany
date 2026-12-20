@@ -20,12 +20,14 @@
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 
 ## 📂 Technical Projects
+## 📂 Technical Projects
 
-- Windows Server & Active Directory Infrastructure Lab
-- Red Hat Enterprise Linux System Administration Lab
-- Advanced Linux Storage Management — LVM, Stratis & VDO
+| Project | Technologies |
+|---|---|
+| [Windows Server Infrastructure](https://github.com/abdelrahmanelgarawany/windows-server-infrastructure) | Windows Server, AD DS, DNS, DHCP, GPO, Hyper-V |
+| [Linux System Administration](https://github.com/abdelrahmanelgarawany/rhel-system-administration) | RHEL 9, Bash, SSH, Systemd, Networking |
+| [Advanced Linux Storage](https://github.com/abdelrahmanelgarawany/advanced-linux-storage) | LVM, Stratis, VDO, XFS, EXT4 |
 
-Project documentation coming soon.
 
 ## 📚 Currently Learning
 
